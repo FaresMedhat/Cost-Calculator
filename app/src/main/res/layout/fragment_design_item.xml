@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout2"
+    android:layout_width="match_parent"
+    android:layout_height="300dp"
+    android:layout_marginTop="15dp"
+    tools:context=".ui.Design_item">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="54dp"
+        android:layoutDirection="ltr"
+        app:cardCornerRadius="40dp"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/img_user"
+            android:layout_width="140dp"
+            android:layout_height="150dp"
+            android:layout_marginLeft="10dp"
+            android:src="@drawable/user">
+
+        </ImageView>
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="210dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="160dp"
+            android:layout_marginTop="15dp"
+            android:text="Name"
+            android:textAlignment="center"
+            android:textSize="30dp"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/txtPay"
+            android:layout_width="210dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="160dp"
+            android:layout_marginTop="60dp"
+            android:text="pay"
+            android:textAlignment="center"
+            android:textSize="30dp"
+
+            >
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/txtRemain"
+            android:layout_width="210dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="160dp"
+            android:layout_marginTop="108dp"
+            android:text="Remain"
+            android:textAlignment="center"
+            android:textSize="30dp"
+
+            >
+
+        </TextView>
+
+    </androidx.cardview.widget.CardView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="164dp"
+        android:layout_alignBottom="@+id/cardView2"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"
+        android:id="@+id/delet"
+        android:src="@drawable/baseline_delete_24"
+        >
+
+    </com.google.android.material.floatingactionbutton.FloatingActionButton>
+
+</RelativeLayout>
